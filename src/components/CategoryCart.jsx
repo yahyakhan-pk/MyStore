@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function CategoryCart({ image, name, description }) {
   return (
@@ -12,12 +13,11 @@ function CategoryCart({ image, name, description }) {
           <p className="text-gray-500 text-sm line-clamp-2">{description}</p>
 
           {/* Add to Cart Button */}
-          <button
+          <Link to="/createProduct"
             className="bg-green-600 text-white text-xs font-medium px-3 py-1.5 rounded-full hover:bg-green-700 hover:shadow-md transition-all duration-300"
-            onClick={() => alert(`${name} added to cart!`)}
           >
             + Add Product
-          </button>
+          </Link>
         </div>
 
         {/* Right Section (Image) */}

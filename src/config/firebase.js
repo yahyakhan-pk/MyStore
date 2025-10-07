@@ -10,7 +10,6 @@ const firebaseConfig = {
   appId: "1:160017728681:web:92adb0f1415187cfc255b8"
 };
 
-// Initialize Firebase
 const app = initializeApp(firebaseConfig);
 
 const auth = getAuth(app);
@@ -20,3 +19,6 @@ export {
     createUserWithEmailAndPassword,
     signInWithEmailAndPassword
 }
+
+
+
